@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><b>⬇︎ Download the free demo</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/mikaelmoran/ShadowLanternStudioII/releases/latest"><b>⬇︎ Download the free demo</b></a> &nbsp;·&nbsp;
   <a href="https://buy.polar.sh/polar_cl_jmzrLGFpj4pYRuCh83IInMX3XygJ1VfLUH00u0ccQG5"><b>🔑 Buy a license key</b></a>
 </p>
 
@@ -112,7 +112,7 @@ Paste it under *Shadow Lantern Studio → Enter license key …* and you're done
 
 ## Install
 
-1. Download `Shadow-Lantern-Studio.dmg` from the [latest release](../../releases/latest).
+1. Download `Shadow-Lantern-Studio.dmg` from the [latest release](https://github.com/mikaelmoran/ShadowLanternStudioII/releases/latest).
 2. Open it and drag **Shadow Lantern Studio** to **Applications**.
 3. Start it. If macOS says the developer can't be verified, open **System Settings → Privacy & Security** and click **Open Anyway** (once).
 
@@ -124,7 +124,7 @@ No accounts, no tracking.
 
 ## Support
 
-Found a bug or have an idea? [Open an issue](../../issues). Please include your macOS version and, if you can, the `.lantern` file.
+Found a bug or have an idea? [Open an issue](https://github.com/mikaelmoran/ShadowLanternStudioII/issues). Please include your macOS version and, if you can, the `.lantern` file.
 
 ---
 

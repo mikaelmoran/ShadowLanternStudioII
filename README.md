@@ -107,8 +107,16 @@ Paste it under *Shadow Lantern Studio → Enter license key …* and you're done
 
 - macOS 14 Sonoma or later, on Apple silicon (M1, M2, M3, M4 …) or Intel.
 - An FDM 3D printer. PLA works great – white or natural for a glowing lantern, dark for crisp projections.
-- Optional: [OrcaSlicer](https://orcaslicer.com) (free) for the built-in slicer and exact print times.
 - English and Swedish. The app follows your Mac's language; switch under *View → Language*.
+
+**Everything works out of the box** – designing, the light simulation, the autopilot, templates, motif extraction,
+3MF/STL export for any slicer (Bambu Studio, OrcaSlicer, PrusaSlicer, Cura …), the print guide and fit tests.
+Nothing else to install.
+
+**For the built-in slicer** (layer preview, exact time and weight, and a `.gcode.3mf` straight to your Bambu Lab printer),
+the app uses the free [OrcaSlicer](https://orcaslicer.com) in the background. Click **Install OrcaSlicer …** in the app's
+*Slicer & preview* card: it downloads the latest official release from OrcaSlicer's own GitHub page and opens it – drag it
+to Applications and the app finds it by itself. OrcaSlicer is a separate, open-source program (AGPL-3.0) and is not bundled.
 
 ## Install
 
